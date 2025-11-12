@@ -2,9 +2,6 @@
 
 A simple yet detailed water tracking application built with React Native (Expo) to help you stay hydrated. This app allows you to track your daily water consumption, set personal goals, view your progress, and toggle between light and dark modes.
 
-## 📸 Screenshots
-
-
 
 ## ✨ Features
 
