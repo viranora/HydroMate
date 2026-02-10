@@ -52,4 +52,4 @@ To run this project locally, follow these steps:
 
 This will open the Metro bundler. You can scan the QR code with the **Expo Go** app on your Android or iOS device to run the app in development mode.
 
-by nora..
+by sema
